@@ -1,0 +1,35 @@
+{
+  "image_pixels": 76800,
+  "weed_coverage_pct": 2.526,
+  "crop_coverage_pct": 5.533,
+  "low_confidence_pct": 0.984,
+  "mean_confidence": 0.9763,
+  "confidence_threshold": 0.65,
+  "alert": false,
+  "classes": [
+    {
+      "class": "Maize",
+      "kind": "crop",
+      "pixels": 2378,
+      "coverage_pct": 3.096
+    },
+    {
+      "class": "Sugar beet",
+      "kind": "crop",
+      "pixels": 1871,
+      "coverage_pct": 2.436
+    },
+    {
+      "class": "Amaranth",
+      "kind": "weed",
+      "pixels": 1160,
+      "coverage_pct": 1.51
+    },
+    {
+      "class": "Chickweed",
+      "kind": "weed",
+      "pixels": 780,
+      "coverage_pct": 1.016
+    }
+  ]
+}
